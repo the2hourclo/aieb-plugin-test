@@ -1,0 +1,39 @@
+{
+  "name": "ai-employee-builder",
+  "version": "0.3.0",
+  "description": "Public AI Employee Builder shell: auto-routing skill stubs + proactive hooks that connect buyers to the gated AIEB MCP server.",
+  "author": {
+    "name": "Rashid Khamis",
+    "email": "rashid@thepeakperformer.io",
+    "url": "https://chiefleverageofficer.substack.com/"
+  },
+  "homepage": "https://chiefleverageofficer.substack.com/",
+  "repository": "https://github.com/the2hourclo/clo-os-plugins",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aieb",
+    "ai-employees",
+    "mcp",
+    "setup"
+  ],
+  "interface": {
+    "displayName": "AI Employee Builder",
+    "shortDescription": "Connects Claude Code to the hosted AIEB MCP runtime.",
+    "longDescription": "A public shell for AI Employee Builder. It contains setup guidance and a local MCP proxy while paid skill instructions are fetched from the licensed AIEB MCP server at runtime.",
+    "developerName": "The 2 Hour CLO",
+    "category": "Productivity",
+    "capabilities": [
+      "MCP",
+      "Setup"
+    ],
+    "websiteURL": "https://chiefleverageofficer.substack.com/",
+    "privacyPolicyURL": "https://chiefleverageofficer.substack.com/",
+    "termsOfServiceURL": "https://chiefleverageofficer.substack.com/",
+    "defaultPrompt": [
+      "Set up AI Employee Builder.",
+      "Connect my AIEB MCP license.",
+      "Help me test the AIEB MCP."
+    ],
+    "brandColor": "#14B8A6"
+  }
+}
